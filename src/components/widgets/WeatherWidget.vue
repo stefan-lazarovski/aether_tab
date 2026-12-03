@@ -58,7 +58,7 @@ interface WeatherPayload {
 }
 
 const CACHE_TTL_MS = 15 * 60 * 1000
-const cacheKey = computed(() => `aethertab:weather:${props.widget.id}`)
+const cacheKey = computed(() => `utilidor:weather:${props.widget.id}`)
 
 const weather = ref<WeatherPayload | null>(null)
 const loading = ref(false)
@@ -350,7 +350,7 @@ onMounted(() => {
       <div
         v-for="(day, idx) in weather.daily"
         :key="day.date"
-        class="flex flex-col items-center gap-1 rounded-xl bg-black/25 border border-white/8 px-1.5 py-1.5 text-center"
+        class="flex flex-col items-center gap-1 rounded-xl bg-[#161F1C]/65 border border-[#24332D] px-1.5 py-1.5 text-center"
       >
         <span class="text-[10px] font-medium aether-text-muted">
           {{ formatShortDay(day.date, idx) }}

@@ -1,24 +1,28 @@
 @import "tailwindcss";
 
 :root {
-  --aether-accent: #34d399;
+  --utilidor-ground: #0D1311;
+  --utilidor-surface: #161F1C;
+  --utilidor-border: #24332D;
+  --utilidor-ink-light: #DCE8E2;
+  --aether-accent: #34D399;
   --aether-accent-rgb: 52 211 153;
   --aether-accent-soft: #6ee7b7;
   --aether-glass-blur: 22px;
   --aether-glass-opacity: 0.56;
-  --aether-text: #f1f5f9;
-  --aether-text-muted: rgba(226, 232, 240, 0.64);
-  --aether-glass-bg: rgba(8, 12, 18, var(--aether-glass-opacity));
-  --aether-glass-border: rgba(255, 255, 255, 0.12);
-  --aether-glass-highlight: rgba(255, 255, 255, 0.14);
+  --aether-text: #eaf2ee;
+  --aether-text-muted: rgba(220, 232, 226, 0.64);
+  --aether-glass-bg: rgba(13, 19, 17, var(--aether-glass-opacity));
+  --aether-glass-border: rgba(220, 232, 226, 0.12);
+  --aether-glass-highlight: rgba(220, 232, 226, 0.13);
   --aether-glass-sheen: linear-gradient(
     155deg,
-    rgba(255, 255, 255, 0.065) 0%,
-    rgba(255, 255, 255, 0.015) 42%,
-    rgba(0, 0, 0, 0.16) 100%
+    rgba(220, 232, 226, 0.06) 0%,
+    rgba(22, 31, 28, 0.02) 42%,
+    rgba(0, 0, 0, 0.2) 100%
   );
-  --aether-input-bg: rgba(4, 7, 13, 0.58);
-  --aether-surface-shadow: 0 20px 50px -16px rgba(0, 0, 0, 0.72);
+  --aether-input-bg: rgba(9, 13, 12, 0.62);
+  --aether-surface-shadow: 0 20px 50px -16px rgba(0, 0, 0, 0.76);
 }
 
 [data-surface-tone="light"] {
@@ -60,7 +64,7 @@ body {
     Roboto,
     sans-serif;
   color: var(--aether-text);
-  background-color: #05070c;
+  background-color: var(--utilidor-ground);
   transition: color 0.3s ease;
 }
 
@@ -94,7 +98,7 @@ body {
 }
 
 .aether-glass:hover {
-  border-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(220, 232, 226, 0.2);
 }
 
 .aether-input {

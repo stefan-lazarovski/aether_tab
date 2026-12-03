@@ -15,7 +15,7 @@ export const SEARCH_ENGINES: SearchEngineDef[] = [
     bang: '!g',
     name: 'Google',
     shortName: 'Google',
-    colorClass: 'bg-sky-500/20 text-sky-300 border-sky-400/30',
+    colorClass: 'bg-[#161F1C] text-[#DCE8E2] border-[#24332D]',
     buildUrl: (q) => `https://www.google.com/search?q=${encodeURIComponent(q)}`,
   },
   {

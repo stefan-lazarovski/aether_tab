@@ -65,10 +65,10 @@ const PALETTES: Record<string, MeshPalette> = {
     label: 'Aurora',
   },
   midnight: {
-    base: 'linear-gradient(135deg, #05070e 0%, #0b1120 55%, #111827 100%)',
-    orb1: 'radial-gradient(circle, rgba(99, 102, 241, 0.28) 0%, transparent 65%)',
-    orb2: 'radial-gradient(circle, rgba(56, 189, 248, 0.22) 0%, transparent 65%)',
-    orb3: 'radial-gradient(circle, rgba(148, 163, 184, 0.16) 0%, transparent 65%)',
+    base: 'linear-gradient(135deg, #070b0a 0%, #0D1311 55%, #161F1C 100%)',
+    orb1: 'radial-gradient(circle, rgba(52, 211, 153, 0.24) 0%, transparent 65%)',
+    orb2: 'radial-gradient(circle, rgba(36, 51, 45, 0.36) 0%, transparent 65%)',
+    orb3: 'radial-gradient(circle, rgba(220, 232, 226, 0.12) 0%, transparent 65%)',
     label: 'Midnight',
   },
   forest: {

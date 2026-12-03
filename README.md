@@ -1,6 +1,6 @@
-# vuedemo
+# Utilidor
 
-This template should help get you started developing with Vue 3 in Vite.
+Fast, customizable, privacy-first browser new-tab extension with weather-synced dark wallpapers and frosted-glass widgets, built with Vue 3, Vite, Tailwind CSS, and Pinia.
 
 ## Recommended IDE Setup
 

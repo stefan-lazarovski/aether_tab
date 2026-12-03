@@ -115,7 +115,7 @@ function exportMarkdown() {
   const link = document.createElement('a')
   const dateTag = new Date().toISOString().slice(0, 10)
   link.href = url
-  link.download = `aethertab-notes-${dateTag}.md`
+  link.download = `utilidor-notes-${dateTag}.md`
   link.click()
   URL.revokeObjectURL(url)
 }
@@ -136,7 +136,7 @@ function exportMarkdown() {
           class="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium transition-colors cursor-pointer"
           :class="
             previewMode
-              ? 'aether-accent-bg text-slate-950'
+              ? 'aether-accent-bg text-[#0D1311] font-semibold'
               : 'bg-white/10 hover:bg-white/20'
           "
           @click="previewMode = !previewMode"
@@ -168,7 +168,7 @@ function exportMarkdown() {
 
     <div
       v-else
-      class="aether-scroll flex-1 min-h-[130px] overflow-y-auto rounded-xl bg-black/15 border border-white/10 p-3 text-xs sm:text-sm space-y-1.5"
+      class="aether-scroll flex-1 min-h-[130px] overflow-y-auto rounded-xl bg-[#0D1311]/55 border border-[#24332D] p-3 text-xs sm:text-sm space-y-1.5"
       v-html="renderedMarkdown"
     />
 

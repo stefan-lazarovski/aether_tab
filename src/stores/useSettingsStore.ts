@@ -18,7 +18,7 @@ export interface AccentPalette {
 }
 
 export const ACCENT_PALETTES: AccentPalette[] = [
-  { id: 'emerald', label: 'Emerald', hex: '#34d399', rgb: '52 211 153', softHex: '#6ee7b7' },
+  { id: 'emerald', label: 'Emerald', hex: '#34D399', rgb: '52 211 153', softHex: '#6ee7b7' },
   { id: 'sky', label: 'Sky', hex: '#38bdf8', rgb: '56 189 248', softHex: '#7dd3fc' },
   { id: 'cyan', label: 'Cyan', hex: '#22d3ee', rgb: '34 211 238', softHex: '#67e8f9' },
   { id: 'violet', label: 'Violet', hex: '#a78bfa', rgb: '167 139 250', softHex: '#c4b5fd' },
@@ -72,7 +72,7 @@ export function createDefaultSettings(): SettingsState {
       weatherOverride: 'auto',
       gradientTheme: 'midnight',
       sourceUrl: './images/weather/rainy-forest.jpg',
-      solidColor: '#070a10',
+      solidColor: '#0D1311',
       blurPx: 2,
       dimOpacity: 0.42,
       hasUploadedImage: false,

@@ -148,7 +148,7 @@ onMounted(() => {
 
         <button
           type="submit"
-          class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl aether-accent-bg text-slate-950 hover:opacity-90 transition-opacity cursor-pointer"
+          class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl aether-accent-bg text-[#0D1311] hover:opacity-90 transition-opacity cursor-pointer"
           aria-label="Run search"
         >
           <CornerDownLeft class="h-4 w-4" />

@@ -1,4 +1,4 @@
-# Project Specification: Custom Vue 3 Browser Landing Page ("AetherTab")
+# Project Specification: Custom Vue 3 Browser Landing Page ("Utilidor")
 
 ## 1. Project Overview
 Build a fast, customizable, privacy-first browser new-tab landing page using **Vue 3 (Composition API)**, **Vite**, **Tailwind CSS**, and **Pinia**. The application should feel snappy, support rich dynamic backgrounds, and feature a modular, drag-and-drop widget grid persisted via `localStorage` (or Chrome/Firefox Extension Storage APIs).

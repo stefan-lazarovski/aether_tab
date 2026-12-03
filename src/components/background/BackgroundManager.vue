@@ -98,7 +98,7 @@ onMounted(async () => {
 
 <template>
   <div
-    class="fixed inset-0 -z-10 overflow-hidden select-none pointer-events-none bg-[#05070c]"
+    class="fixed inset-0 -z-10 overflow-hidden select-none pointer-events-none bg-[#0D1311]"
     aria-hidden="true"
   >
     <!-- Weather-Synced or Custom High-Res Wallpaper with Smooth Crossfade -->
@@ -150,14 +150,14 @@ onMounted(async () => {
 
     <!-- User-Controlled Dark Dimming Overlay -->
     <div
-      class="absolute inset-0 bg-[#04070d] transition-opacity duration-300"
+      class="absolute inset-0 bg-[#0D1311] transition-opacity duration-300"
       :style="{ opacity: settingsStore.background.dimOpacity }"
     />
 
     <!-- Deep Moody Edge Vignette -->
     <div
       class="absolute inset-0"
-      style="background: radial-gradient(ellipse at center, transparent 32%, rgba(2, 4, 9, 0.62) 100%)"
+      style="background: radial-gradient(ellipse at center, transparent 32%, rgba(5, 9, 8, 0.66) 100%)"
     />
   </div>
 </template>

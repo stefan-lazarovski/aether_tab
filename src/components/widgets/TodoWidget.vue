@@ -110,7 +110,7 @@ onMounted(() => {
       />
       <button
         type="submit"
-        class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl aether-accent-bg text-slate-950 hover:opacity-90 transition-opacity cursor-pointer"
+        class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl aether-accent-bg text-[#0D1311] hover:opacity-90 transition-opacity cursor-pointer"
         aria-label="Add task"
       >
         <Plus class="h-4 w-4" />
@@ -122,7 +122,7 @@ onMounted(() => {
       <li
         v-for="task in items"
         :key="task.id"
-        class="group/todo flex items-start gap-2.5 rounded-xl px-2.5 py-2 bg-white/5 hover:bg-white/10 border border-white/8 transition-colors"
+        class="group/todo flex items-start gap-2.5 rounded-xl px-2.5 py-2 bg-[#161F1C]/60 hover:bg-[#1B2622]/80 border border-[#24332D] transition-colors"
       >
         <button
           type="button"

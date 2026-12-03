@@ -10,11 +10,11 @@ import {
   Palette,
   Plus,
   RotateCcw,
-  Sparkles,
   Trash2,
   Upload,
   X,
 } from 'lucide-vue-next'
+import utilidorLogo from '@/assets/images/utilidor.png'
 import {
   ACCENT_PALETTES,
   CURATED_WALLPAPERS,
@@ -23,7 +23,7 @@ import {
 import { WIDGET_CATALOG, useWidgetsStore } from '@/stores/useWidgetsStore'
 import { useWallpaper } from '@/composables/useWallpaper'
 import { useWeatherAtmosphere } from '@/composables/useWeatherAtmosphere'
-import type { AetherTabBackup, GradientThemeId, WidgetType } from '@/types/widgets'
+import type { UtilidorBackup, GradientThemeId, WidgetType } from '@/types/widgets'
 
 const props = defineProps<{
   open: boolean
@@ -56,7 +56,7 @@ const GRADIENT_THEMES: Array<{ id: GradientThemeId; label: string; preview: stri
   { id: 'ocean', label: 'Ocean', preview: 'linear-gradient(135deg, #061326, #0369a1, #22d3ee)' },
 ]
 
-const SOLID_PRESETS = ['#05070c', '#0b101b', '#14171f', '#0d1b1e', '#111827', '#1e293b']
+const SOLID_PRESETS = ['#0D1311', '#161F1C', '#0b101b', '#14171f', '#111827', '#1e293b']
 
 function flashStatus(msg: string) {
   statusMessage.value = msg
@@ -123,7 +123,7 @@ async function removeUploadedImage() {
 }
 
 function exportBackup() {
-  const backup: AetherTabBackup = {
+  const backup: UtilidorBackup = {
     version: 1,
     exportedAt: new Date().toISOString(),
     settings: JSON.parse(JSON.stringify(settingsStore.$state)),
@@ -133,7 +133,7 @@ function exportBackup() {
   const url = URL.createObjectURL(blob)
   const link = document.createElement('a')
   link.href = url
-  link.download = `aethertab-backup-${new Date().toISOString().slice(0, 10)}.json`
+  link.download = `utilidor-backup-${new Date().toISOString().slice(0, 10)}.json`
   link.click()
   URL.revokeObjectURL(url)
   flashStatus('Backup JSON downloaded')
@@ -146,7 +146,7 @@ async function handleImportBackup(event: Event) {
 
   try {
     const text = await file.text()
-    const parsed = JSON.parse(text) as Partial<AetherTabBackup>
+    const parsed = JSON.parse(text) as Partial<UtilidorBackup>
     if (!parsed || !Array.isArray(parsed.widgets) || !parsed.settings) {
       throw new Error('Invalid backup structure')
     }
@@ -214,14 +214,14 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
         v-if="open"
         role="dialog"
         aria-modal="true"
-        aria-label="AetherTab Settings"
-        class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-[#070a10]/94 text-slate-100 backdrop-blur-2xl border-l border-white/10 shadow-2xl flex flex-col"
+        aria-label="Utilidor Settings"
+        class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-[#0D1311]/95 text-[#eaf2ee] backdrop-blur-2xl border-l border-[#24332D] shadow-2xl flex flex-col"
       >
         <!-- Drawer Header -->
         <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
-          <div class="flex items-center gap-2">
-            <Sparkles class="h-4 w-4 aether-accent-text" />
-            <h2 class="text-base font-semibold tracking-tight">AetherTab Studio</h2>
+          <div class="flex items-center gap-2.5">
+            <img :src="utilidorLogo" alt="Utilidor" class="h-5 w-5 rounded-[5px] shadow-xs" />
+            <h2 class="text-base font-semibold tracking-tight">Utilidor Studio</h2>
           </div>
           <button
             type="button"

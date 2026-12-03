@@ -2,7 +2,7 @@ export type WidgetType = 'clock' | 'search' | 'bookmarks' | 'todo' | 'notes' | '
 
 export type FocusProfileId = 'all' | 'deep-work' | 'morning' | 'chill'
 
-export type AccentColorId = 'sky' | 'violet' | 'emerald' | 'amber' | 'rose' | 'cyan'
+export type AccentColorId = 'emerald' | 'sky' | 'cyan' | 'violet' | 'amber' | 'rose'
 
 export type GradientThemeId = 'auto' | 'aurora' | 'sunset' | 'midnight' | 'forest' | 'ocean'
 
@@ -117,7 +117,7 @@ export interface FocusProfileDefinition {
   suggestedGradient?: GradientThemeId
 }
 
-export interface AetherTabBackup {
+export interface UtilidorBackup {
   version: 1
   exportedAt: string
   settings: SettingsState

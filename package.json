@@ -1,5 +1,5 @@
 {
-  "name": "vuedemo",
+  "name": "utilidor",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "build-only": "vite build",
     "type-check": "vue-tsc --build",
-    "pack": "npm run build && pwsh -NoProfile -Command \"Compress-Archive -Path dist\\* -DestinationPath aethertab-chrome-store.zip -Force\""
+    "pack": "npm run build && pwsh -NoProfile -Command \"Compress-Archive -Path dist\\* -DestinationPath utilidor-chrome-store.zip -Force\""
   },
   "dependencies": {
     "@vueuse/core": "^15.1.0",

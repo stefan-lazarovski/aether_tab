@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { Check, LayoutGrid, Settings, Sparkles } from 'lucide-vue-next'
+import { Check, LayoutGrid, Settings } from 'lucide-vue-next'
+import utilidorLogo from '@/assets/images/utilidor.png'
 import BackgroundManager from '@/components/background/BackgroundManager.vue'
 import WidgetGrid from '@/components/layout/WidgetGrid.vue'
 import SettingsDrawer from '@/components/layout/SettingsDrawer.vue'
@@ -34,9 +35,9 @@ const rootStyle = computed(() => {
 
     <!-- Subtle Top Bar: Focus Mode Switcher -->
     <header class="w-full max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-2 text-xs font-semibold tracking-wide opacity-80">
-        <Sparkles class="h-3.5 w-3.5 aether-accent-text" />
-        <span>AetherTab</span>
+      <div class="flex items-center gap-2 text-xs font-semibold tracking-wide opacity-90">
+        <img :src="utilidorLogo" alt="Utilidor" class="h-5 w-5 rounded-[5px] shadow-xs" />
+        <span>Utilidor</span>
       </div>
 
       <nav
@@ -50,7 +51,7 @@ const rootStyle = computed(() => {
           class="rounded-full px-3 py-1 text-xs font-medium transition-all cursor-pointer"
           :class="
             settingsStore.activeProfile === profile.id
-              ? 'aether-accent-bg text-slate-950 shadow-xs'
+              ? 'aether-accent-bg text-[#0D1311] font-semibold shadow-xs'
               : 'aether-text-muted hover:text-[var(--aether-text)]'
           "
           :title="profile.description"
@@ -106,7 +107,7 @@ const rootStyle = computed(() => {
       <button
         type="button"
         class="aether-glass inline-flex h-10 w-10 items-center justify-center rounded-full hover:scale-105 active:scale-95 transition-transform cursor-pointer"
-        title="Customize AetherTab"
+        title="Customize Utilidor"
         aria-label="Open Settings"
         @click="settingsOpen = true"
       >

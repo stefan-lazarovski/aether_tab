@@ -12,7 +12,7 @@ function getChromeStorageLocal(): ChromeStorageArea | null {
   return g.chrome?.storage?.local ?? null
 }
 
-const STORAGE_PREFIX = 'aethertab:v2:'
+const STORAGE_PREFIX = 'utilidor:v2:'
 
 function isPlainObject(val: unknown): val is Record<string, unknown> {
   return typeof val === 'object' && val !== null && !Array.isArray(val)

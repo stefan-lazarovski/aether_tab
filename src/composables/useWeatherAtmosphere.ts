@@ -17,7 +17,7 @@ export const WEATHER_SCENES: WeatherSceneDefinition[] = [
     subtitle: 'Rain, drizzle, fog & cloudy skies',
     imageUrl: './images/weather/rainy-forest.jpg',
     tintOverlay:
-      'linear-gradient(180deg, rgba(4, 10, 12, 0.35) 0%, rgba(4, 12, 14, 0.22) 50%, rgba(3, 8, 10, 0.55) 100%)',
+      'linear-gradient(180deg, rgba(13, 19, 17, 0.42) 0%, rgba(13, 19, 17, 0.24) 50%, rgba(8, 12, 11, 0.6) 100%)',
     hasRainEffect: true,
   },
   {
@@ -83,7 +83,7 @@ export function mapWmoToScene(weatherCode: number, isDay: boolean): WeatherScene
   return isDay ? 'clear-day' : 'clear-night'
 }
 
-const LIVE_STORAGE_KEY = 'aethertab:live-weather-scene'
+const LIVE_STORAGE_KEY = 'utilidor:live-weather-scene'
 
 function readInitialScene(): WeatherSceneId {
   try {

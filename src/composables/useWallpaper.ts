@@ -1,6 +1,6 @@
 import { ref } from 'vue'
 
-const DB_NAME = 'aethertab-media'
+const DB_NAME = 'utilidor-media'
 const STORE_NAME = 'wallpapers'
 const UPLOADED_KEY = 'custom-wallpaper'
 

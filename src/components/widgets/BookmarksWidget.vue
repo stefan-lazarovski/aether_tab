@@ -156,7 +156,7 @@ function setLayout(layout: 'grid' | 'compact') {
         class="rounded-full px-2.5 py-0.5 text-[11px] font-medium transition-colors cursor-pointer shrink-0"
         :class="
           activeFolder === folder
-            ? 'aether-accent-bg text-slate-950'
+            ? 'aether-accent-bg text-[#0D1311] font-semibold'
             : 'bg-white/8 aether-text-muted hover:bg-white/15'
         "
         @click="activeFolder = folder"
@@ -221,7 +221,7 @@ function setLayout(layout: 'grid' | 'compact') {
       <div
         v-for="item in filteredItems"
         :key="item.id"
-        class="group/bm relative flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/5 hover:bg-white/12 hover:border-white/20 transition-all"
+        class="group/bm relative flex items-center gap-2.5 rounded-xl border border-[#24332D] bg-[#161F1C]/58 hover:bg-[#1B2622]/85 hover:border-[#2B3C36] transition-all"
         :class="settings.layout === 'compact' ? 'px-2.5 py-2' : 'p-2.5'"
       >
         <a
@@ -230,7 +230,7 @@ function setLayout(layout: 'grid' | 'compact') {
           rel="noopener noreferrer"
         >
           <div
-            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-black/25 border border-white/10 overflow-hidden"
+            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0D1311]/75 border border-[#24332D] overflow-hidden"
           >
             <img
               v-if="getFaviconUrl(item.url) && !failedIcons[item.id]"
