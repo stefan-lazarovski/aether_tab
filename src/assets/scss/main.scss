@@ -1,0 +1,147 @@
+@font-face {
+    font-family: "Commissioner-Bold";
+    src: url('../fonts/Commissioner-Bold.ttf') format(truetype);
+    font-display: swap;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Commissioner-SemiBold";
+    src: url('../fonts/Commissioner-SemiBold.ttf') format(truetype);
+    font-display: swap;
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Commissioner-Medium";
+    src: url('../fonts/Commissioner-Medium.ttf') format(truetype);
+    font-display: swap;
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Commissioner-Regular";
+    src: url('../fonts/Commissioner-Regular.ttf') format(truetype);
+    font-display: swap;
+    font-weight: 400;
+}
+
+:root {
+    --dark: #080705;
+    --dark2: #020100;
+    --bg: #FFFFFA;
+    --surface: #FAFFFD;
+    --text: #121316;
+    --accent: #912F40;
+    --primary: #235789;
+    --primary-darker: #153451;
+    --muted: #494E5A;
+
+    --fs-sm: clamp(0.79rem, -0.01vi + 0.79rem, 0.78rem);
+    --fs-base: clamp(0.94rem, 0.07vi + 0.93rem, 1rem);
+    --fs-md: clamp(1.12rem, 0.18vi + 1.08rem, 1.28rem);
+    --fs-lg: clamp(1.33rem, 0.35vi + 1.26rem, 1.65rem);
+    --fs-xl: clamp(1.58rem, 0.58vi + 1.47rem, 2.12rem);
+    --fs-xxl: clamp(1.88rem, 0.9vi + 1.71rem, 2.73rem);
+    --fs-xxxl: clamp(2.24rem, 1.35vi + 1.98rem, 3.5rem);
+
+    --font-regular: "Commissioner-Regular";
+    --font-medium: "Commissioner-Medium";
+    --font-semibold: "Commissioner-SemiBold";
+    --font-bold: "Commissioner-Bold";
+}
+
+body {
+    font-family: var(--font-regular) ,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: var(--fs-base);
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+h1 {
+    font-size: var(--fs-xxxl);
+}
+h2 {
+    font-size: var(--fs-xxl);
+}
+h3 {
+    font-size: var(--fs-xl);
+}
+h4 {
+    font-size: var(--fs-lg);
+}
+h5 {
+    font-size: var(--fs-md);
+}
+h6 {
+    font-size: var(--fs-base);
+}
+small, .text-sm {
+    font-size: var(--fs-sm);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-bold);
+    line-height: calc(4px + 2ex);
+}
+
+.site-header {
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid var(--surface);
+
+    .header--wrapper {
+        padding: 1rem 2rem;
+
+        .link {
+            display: inline-block;
+            color: white;
+            padding: 0.5rem;
+        }
+    }
+}
+
+.page-banner {
+    position: relative;
+    padding: max(4rem, 7vw);
+
+    .bg-cover {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        pointer-events: none;
+        user-select: none;
+    }
+}
+
+.hasOverlay {
+    position: relative;
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0; right: 0;
+        width: 100%;
+        height: 100%;
+        background-image: linear-gradient(
+            to bottom right,
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        );
+        z-index: 10;
+    }
+
+    .container {
+        position: relative;
+        z-index: 20;
+        color: white;
+    }
+}

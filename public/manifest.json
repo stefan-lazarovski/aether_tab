@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AetherTab",
+  "version": "1.0.0",
+  "description": "Fast, customizable, privacy-first browser new-tab landing page with dynamic ambient wallpapers and modular widgets.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "aethertab@local.extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}
